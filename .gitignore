@@ -1,0 +1,8 @@
+# Bi mat va bao cao co thong tin ca nhan
+environment
+.env
+flows_cred.json
+*.docx
+# File sinh ra
+node_modules/
+build/

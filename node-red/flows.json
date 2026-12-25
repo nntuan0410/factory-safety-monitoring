@@ -1,0 +1,1798 @@
+[
+    {
+        "id": "020ab8cccc79a7a4",
+        "type": "tab",
+        "label": "Factory Safety Pro",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "0ed1e141e677413e",
+        "type": "tab",
+        "label": "CC2530 Zigbee Bridge",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "014b5aab1201f648",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "192.168.1.21",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "f36456acbd195a75",
+        "type": "mqtt-broker",
+        "name": "localhost",
+        "broker": "192.168.1.87",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "mqtt_broker",
+        "type": "mqtt-broker",
+        "name": "Local MQTT",
+        "broker": "192.168.1.21",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "dashboard_tab",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "dashboard_group",
+        "type": "ui_group",
+        "name": "Room Monitor",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "6692047783eb86f6",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "a010767207b8628c",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "192.168.1.21",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "863e2cf814eefafc",
+        "type": "mqtt-broker",
+        "name": "MQTT OUT FAN",
+        "broker": "192.168.1.21",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "61ea72a6d753089c",
+        "type": "ui_tab",
+        "name": "ESP32 Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "a09c5080169f7401",
+        "type": "ui_group",
+        "name": "ESP32 Control",
+        "tab": "61ea72a6d753089c",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "8a7cbd64e6711a8f",
+        "type": "ui_group",
+        "name": "Led",
+        "tab": "dashboard_tab",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": "/led"
+    },
+    {
+        "id": "mqtt_broker_rpi",
+        "type": "mqtt-broker",
+        "name": "Raspberry Pi MQTT",
+        "broker": "127.0.0.1",
+        "port": "1883",
+        "clientid": "",
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": ""
+    },
+    {
+        "id": "ui_tab_led",
+        "type": "ui_tab",
+        "name": "ESP32 Control Panel",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "ui_group_led",
+        "type": "ui_group",
+        "name": "LED Control",
+        "tab": "ui_tab_led",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false
+    },
+    {
+        "id": "mqtt_local",
+        "type": "mqtt-broker",
+        "name": "Local MQTT",
+        "broker": "127.0.0.1",
+        "port": "1883",
+        "clientid": "",
+        "usetls": false
+    },
+    {
+        "id": "ui_tab_main",
+        "type": "ui_tab",
+        "name": "ESP32 Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "ui_group_sht31",
+        "type": "ui_group",
+        "name": "ESP32 SHT31",
+        "tab": "ui_tab_main",
+        "order": 1,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "88c52c8a60c19cf9",
+        "type": "ui_group",
+        "name": "ESP32 Controls",
+        "tab": "ui_tab_main",
+        "order": 2,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "8a68a23dc9e8b2a5",
+        "type": "mqtt-broker",
+        "name": "Localhost MQTT",
+        "broker": "127.0.0.1",
+        "port": "1883",
+        "clientid": "NodeREDClient",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "ff8a33a87f94b8e2",
+        "type": "ui_tab",
+        "name": "ESP32 Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "c7d23d45bb5a5f7c",
+        "type": "ui_group",
+        "name": "Sensor Data",
+        "tab": "ff8a33a87f94b8e2",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "db9f2a40e5a93e5d",
+        "type": "ui_group",
+        "name": "Control Panel",
+        "tab": "ff8a33a87f94b8e2",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "c1178a510b9c4760",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "192.168.1.21",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "e1f28742b7f54cce",
+        "type": "ui_tab",
+        "name": "Factory Safety",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "80add50b50794046",
+        "type": "ui_group",
+        "name": "System Overview",
+        "tab": "e1f28742b7f54cce",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "5090338c98a54312",
+        "type": "ui_group",
+        "name": "Sensor Data",
+        "tab": "e1f28742b7f54cce",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "65fbc1a9605b4a83",
+        "type": "ui_group",
+        "name": "Gas Monitoring",
+        "tab": "e1f28742b7f54cce",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "b5e5492c3ec14915",
+        "type": "ui_group",
+        "name": "Control Panel",
+        "tab": "e1f28742b7f54cce",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "5781f8bb6e984c15",
+        "type": "ui_group",
+        "name": "History Chart",
+        "tab": "e1f28742b7f54cce",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f8614d6239eb4b77",
+        "type": "mqtt-broker",
+        "name": "Raspberry Pi Mosquitto",
+        "broker": "192.168.1.21",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "424e629c4e6c4d75",
+        "type": "ui_tab",
+        "name": "🏭 Factory Safety Monitoring System",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "f9dfc53115e54ea7",
+        "type": "ui_group",
+        "name": "System Overview",
+        "tab": "424e629c4e6c4d75",
+        "order": 1,
+        "disp": false,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "e528a925dc4548e8",
+        "type": "ui_group",
+        "name": "Temperature",
+        "tab": "424e629c4e6c4d75",
+        "order": 2,
+        "disp": false,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3b2631879a9844eb",
+        "type": "ui_group",
+        "name": "Humidity",
+        "tab": "424e629c4e6c4d75",
+        "order": 3,
+        "disp": false,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "9299ffff7bd14318",
+        "type": "ui_group",
+        "name": "Gas Monitoring",
+        "tab": "424e629c4e6c4d75",
+        "order": 4,
+        "disp": false,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c0947580159b4292",
+        "type": "ui_group",
+        "name": "History",
+        "tab": "424e629c4e6c4d75",
+        "order": 5,
+        "disp": false,
+        "width": "18",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "d4308d870bbd4ae8",
+        "type": "ui_group",
+        "name": "Control Panel",
+        "tab": "424e629c4e6c4d75",
+        "order": 6,
+        "disp": false,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "afad42b9d8fe4cd3",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "127.0.0.1",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ca52a72c2f393b5f",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "/dev/serial0",
+        "serialbaud": "9600",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "factory_mqtt_broker",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "127.0.0.1",
+        "port": "1883",
+        "clientid": "factory-safety-responsive-dashboard",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {}
+    },
+    {
+        "id": "factory_ui_group",
+        "type": "ui_group",
+        "name": "Full Dashboard",
+        "tab": "424e629c4e6c4d75",
+        "order": 7,
+        "disp": false,
+        "width": "24",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "615d88b27d44037e",
+        "type": "inject",
+        "z": "020ab8cccc79a7a4",
+        "name": "Refresh online status",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "__tick__",
+        "payload": "",
+        "payloadType": "date",
+        "x": 380,
+        "y": 80,
+        "wires": [
+            [
+                "dd34a20f3e9b5e9c"
+            ]
+        ]
+    },
+    {
+        "id": "4dcc9d55a43b3d39",
+        "type": "mqtt in",
+        "z": "020ab8cccc79a7a4",
+        "name": "Temperature",
+        "topic": "esp32/temp",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "afad42b9d8fe4cd3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 200,
+        "wires": [
+            [
+                "6b38c585366617be"
+            ]
+        ]
+    },
+    {
+        "id": "6b38c585366617be",
+        "type": "function",
+        "z": "020ab8cccc79a7a4",
+        "name": "Temperature → Number",
+        "func": "let value = Number(msg.payload);\n\nif (!Number.isFinite(value)) {\n    return null;\n}\n\nmsg.payload = value;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 350,
+        "y": 200,
+        "wires": [
+            [
+                "711fe2a58a0e64d0",
+                "ae77176b8e6c5c46",
+                "dd34a20f3e9b5e9c"
+            ]
+        ]
+    },
+    {
+        "id": "70c98f6b10d55a54",
+        "type": "mqtt in",
+        "z": "020ab8cccc79a7a4",
+        "name": "Humidity",
+        "topic": "esp32/humi",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "afad42b9d8fe4cd3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 260,
+        "wires": [
+            [
+                "2dad70200eb10c8b"
+            ]
+        ]
+    },
+    {
+        "id": "2dad70200eb10c8b",
+        "type": "function",
+        "z": "020ab8cccc79a7a4",
+        "name": "Humidity → Number",
+        "func": "let value = Number(msg.payload);\n\nif (!Number.isFinite(value)) {\n    return null;\n}\n\nmsg.payload = value;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 260,
+        "wires": [
+            [
+                "6bf27e4be7dd12c1",
+                "d6d52812830b5654",
+                "dd34a20f3e9b5e9c"
+            ]
+        ]
+    },
+    {
+        "id": "0f4be9d625c45457",
+        "type": "mqtt in",
+        "z": "020ab8cccc79a7a4",
+        "name": "Gas ADC",
+        "topic": "esp32/gas",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "afad42b9d8fe4cd3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 320,
+        "wires": [
+            [
+                "8e65f5339741be92"
+            ]
+        ]
+    },
+    {
+        "id": "8e65f5339741be92",
+        "type": "function",
+        "z": "020ab8cccc79a7a4",
+        "name": "Gas → Number",
+        "func": "let value = Number(msg.payload);\n\nif (!Number.isFinite(value)) {\n    return null;\n}\n\nmsg.payload = value;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 320,
+        "wires": [
+            [
+                "b33172ec88e2a33c",
+                "5f4a3ede19175cee",
+                "dd34a20f3e9b5e9c"
+            ]
+        ]
+    },
+    {
+        "id": "97b69175464e5234",
+        "type": "mqtt in",
+        "z": "020ab8cccc79a7a4",
+        "name": "Smoke Status",
+        "topic": "esp32/smoke",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "afad42b9d8fe4cd3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 380,
+        "wires": [
+            [
+                "ada35c7c17e67988"
+            ]
+        ]
+    },
+    {
+        "id": "ada35c7c17e67988",
+        "type": "function",
+        "z": "020ab8cccc79a7a4",
+        "name": "Normalize Smoke",
+        "func": "let value = String(msg.payload || \"\").trim().toUpperCase();\n\nif (\n    value === \"SMOKE_DETECTED\" ||\n    value === \"DETECTED\" ||\n    value === \"TRUE\" ||\n    value === \"1\"\n) {\n    msg.payload = \"SMOKE_DETECTED\";\n}\nelse {\n    msg.payload = \"NORMAL\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 380,
+        "wires": [
+            [
+                "dd34a20f3e9b5e9c"
+            ]
+        ]
+    },
+    {
+        "id": "dd34a20f3e9b5e9c",
+        "type": "function",
+        "z": "020ab8cccc79a7a4",
+        "name": "System status + offline logic",
+        "func": "const now = Date.now();\nconst topic = msg.topic || \"\";\n\nif (topic === \"esp32/temp\") {\n    const value = Number(msg.payload);\n    if (Number.isFinite(value)) flow.set(\"temp\", value);\n    flow.set(\"lastData\", now);\n}\n\nif (topic === \"esp32/humi\") {\n    const value = Number(msg.payload);\n    if (Number.isFinite(value)) flow.set(\"humi\", value);\n    flow.set(\"lastData\", now);\n}\n\nif (topic === \"esp32/gas\") {\n    const value = Number(msg.payload);\n    if (Number.isFinite(value)) flow.set(\"gas\", value);\n    flow.set(\"lastData\", now);\n}\n\nif (topic === \"esp32/smoke\") {\n    flow.set(\"smoke\", String(msg.payload).trim().toUpperCase());\n    flow.set(\"lastData\", now);\n}\n\nconst temp = Number(flow.get(\"temp\") ?? 0);\nconst humi = Number(flow.get(\"humi\") ?? 0);\nconst gas = Number(flow.get(\"gas\") ?? 0);\nconst smoke = String(flow.get(\"smoke\") ?? \"NO DATA\").toUpperCase();\nconst lastData = Number(flow.get(\"lastData\") ?? 0);\n\nconst online = lastData > 0 && (now - lastData) <= 15000;\nconst smokeAlarm =\n    smoke.includes(\"DETECTED\") ||\n    smoke.includes(\"DANGER\") ||\n    smoke.includes(\"ALARM\") ||\n    smoke === \"SMOKE\";\n\nlet level = \"NORMAL\";\nlet message = \"System operating normally\";\n\nif (!online) {\n    level = \"OFFLINE\";\n    message = \"No sensor data received\";\n}\nelse if (temp >= 45 || gas >= 2500 || smokeAlarm) {\n    level = \"DANGER\";\n    message = \"Critical condition detected\";\n}\nelse if (temp >= 35 || gas >= 1800) {\n    level = \"WARNING\";\n    message = \"Warning threshold exceeded\";\n}\n\nlet gasState = \"SAFE\";\nif (gas >= 2500) gasState = \"DANGER\";\nelse if (gas >= 1800) gasState = \"WARNING\";\n\nmsg.payload = {\n    online,\n    level,\n    message,\n    temp: temp.toFixed(1),\n    humi: humi.toFixed(1),\n    gas: Math.round(gas),\n    gasState,\n    smoke,\n    updated: lastData ? new Date(lastData).toLocaleTimeString(\"vi-VN\") : \"--:--:--\"\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 300,
+        "wires": [
+            [
+                "3fe7aa2bb715f0ae",
+                "a118a8509642e035",
+                "0b659ad596486a68"
+            ]
+        ]
+    },
+    {
+        "id": "3fe7aa2bb715f0ae",
+        "type": "ui_template",
+        "z": "020ab8cccc79a7a4",
+        "group": "f9dfc53115e54ea7",
+        "name": "System Overview Card",
+        "order": 1,
+        "width": "6",
+        "height": "6",
+        "format": "<div class=\"system-card\">\n  <div class=\"system-title\">🏭 Factory Safety Monitoring</div>\n\n  <div class=\"status-badge\"\n       ng-class=\"{\n         'status-normal':msg.payload.level==='NORMAL',\n         'status-warning':msg.payload.level==='WARNING',\n         'status-danger':msg.payload.level==='DANGER',\n         'status-offline':msg.payload.level==='OFFLINE'\n       }\">\n    <span ng-if=\"msg.payload.level==='NORMAL'\">● NORMAL</span>\n    <span ng-if=\"msg.payload.level==='WARNING'\">● WARNING</span>\n    <span ng-if=\"msg.payload.level==='DANGER'\">● DANGER</span>\n    <span ng-if=\"msg.payload.level==='OFFLINE'\">● OFFLINE</span>\n  </div>\n\n  <div class=\"metric-grid\">\n    <div class=\"metric-item\">\n      <div class=\"metric-label\">Temperature</div>\n      <div class=\"metric-value\">🌡 {{msg.payload.temp}} °C</div>\n    </div>\n    <div class=\"metric-item\">\n      <div class=\"metric-label\">Humidity</div>\n      <div class=\"metric-value\">💧 {{msg.payload.humi}} %</div>\n    </div>\n    <div class=\"metric-item\">\n      <div class=\"metric-label\">Gas level</div>\n      <div class=\"metric-value\">🔥 {{msg.payload.gas}} ADC</div>\n    </div>\n    <div class=\"metric-item\">\n      <div class=\"metric-label\">Smoke</div>\n      <div class=\"metric-value\">🚨 {{msg.payload.smoke}}</div>\n    </div>\n  </div>\n\n  <div class=\"status-footer\">\n    <span>{{msg.payload.message}}</span>\n    <span>Updated: {{msg.payload.updated}}</span>\n  </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "overview-widget",
+        "x": 930,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "711fe2a58a0e64d0",
+        "type": "ui_gauge",
+        "z": "020ab8cccc79a7a4",
+        "name": "Temperature Gauge",
+        "group": "e528a925dc4548e8",
+        "order": 1,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "🌡 Temperature",
+        "label": "°C",
+        "format": "{{value | number:1}}",
+        "min": 0,
+        "max": 60,
+        "colors": [
+            "#38bdf8",
+            "#facc15",
+            "#ef4444"
+        ],
+        "seg1": "35",
+        "seg2": "45",
+        "diff": false,
+        "className": "",
+        "x": 650,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "6bf27e4be7dd12c1",
+        "type": "ui_gauge",
+        "z": "020ab8cccc79a7a4",
+        "name": "Humidity Gauge",
+        "group": "3b2631879a9844eb",
+        "order": 1,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "💧 Humidity",
+        "label": "%",
+        "format": "{{value | number:1}}",
+        "min": 0,
+        "max": 100,
+        "colors": [
+            "#f59e0b",
+            "#22c55e",
+            "#38bdf8"
+        ],
+        "seg1": "40",
+        "seg2": "70",
+        "diff": false,
+        "className": "",
+        "x": 650,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "b33172ec88e2a33c",
+        "type": "ui_gauge",
+        "z": "020ab8cccc79a7a4",
+        "name": "Gas Gauge",
+        "group": "9299ffff7bd14318",
+        "order": 1,
+        "width": "6",
+        "height": "5",
+        "gtype": "gage",
+        "title": "🔥 Gas Level",
+        "label": "ADC",
+        "format": "{{value | number:0}}",
+        "min": 0,
+        "max": 4095,
+        "colors": [
+            "#22c55e",
+            "#facc15",
+            "#ef4444"
+        ],
+        "seg1": "1800",
+        "seg2": "2500",
+        "diff": false,
+        "className": "",
+        "x": 650,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "a118a8509642e035",
+        "type": "ui_template",
+        "z": "020ab8cccc79a7a4",
+        "group": "9299ffff7bd14318",
+        "name": "Gas and Smoke Status",
+        "order": 2,
+        "width": "6",
+        "height": "1",
+        "format": "<div class=\"mini-status\">\n  <div>\n    <span class=\"dot\"\n          ng-class=\"{\n            'dot-online':msg.payload.gasState==='SAFE' && msg.payload.online,\n            'dot-warning':msg.payload.gasState==='WARNING' && msg.payload.online,\n            'dot-danger':msg.payload.gasState==='DANGER' && msg.payload.online,\n            'dot-offline':!msg.payload.online\n          }\"></span>\n    <strong>Gas / Smoke Status</strong>\n  </div>\n  <div>\n    {{msg.payload.online ? (msg.payload.gasState + ' · ' + msg.payload.smoke) : 'OFFLINE'}}\n  </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "mini-widget",
+        "x": 940,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ae77176b8e6c5c46",
+        "type": "ui_chart",
+        "z": "020ab8cccc79a7a4",
+        "name": "Temperature History",
+        "group": "c0947580159b4292",
+        "order": 1,
+        "width": "6",
+        "height": "5",
+        "label": "🌡 Temperature History (°C)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Waiting for temperature data...",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "60",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": true,
+        "useUTC": false,
+        "colors": [
+            "#38bdf8",
+            "#22c55e",
+            "#ef4444",
+            "#facc15",
+            "#a78bfa",
+            "#fb7185",
+            "#34d399",
+            "#f97316",
+            "#94a3b8"
+        ],
+        "outputs": 1,
+        "className": "",
+        "x": 660,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d6d52812830b5654",
+        "type": "ui_chart",
+        "z": "020ab8cccc79a7a4",
+        "name": "Humidity History",
+        "group": "c0947580159b4292",
+        "order": 2,
+        "width": "6",
+        "height": "5",
+        "label": "💧 Humidity History (%)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Waiting for humidity data...",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "100",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": true,
+        "useUTC": false,
+        "colors": [
+            "#22c55e",
+            "#38bdf8",
+            "#ef4444",
+            "#facc15",
+            "#a78bfa",
+            "#fb7185",
+            "#34d399",
+            "#f97316",
+            "#94a3b8"
+        ],
+        "outputs": 1,
+        "className": "",
+        "x": 650,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5f4a3ede19175cee",
+        "type": "ui_chart",
+        "z": "020ab8cccc79a7a4",
+        "name": "Gas History",
+        "group": "c0947580159b4292",
+        "order": 3,
+        "width": "6",
+        "height": "5",
+        "label": "🔥 Gas History (ADC)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Waiting for gas data...",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "4095",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": true,
+        "useUTC": false,
+        "colors": [
+            "#f59e0b",
+            "#38bdf8",
+            "#ef4444",
+            "#facc15",
+            "#a78bfa",
+            "#fb7185",
+            "#34d399",
+            "#f97316",
+            "#94a3b8"
+        ],
+        "outputs": 1,
+        "className": "",
+        "x": 630,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "35a3543cd26b9329",
+        "type": "mqtt out",
+        "z": "020ab8cccc79a7a4",
+        "name": "ESP32 Control Commands",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "afad42b9d8fe4cd3",
+        "x": 940,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "c67bed85915aa7f4",
+        "type": "ui_switch",
+        "z": "020ab8cccc79a7a4",
+        "name": "Gas Indicator",
+        "label": "🔥 Gas Indicator",
+        "tooltip": "",
+        "group": "d4308d870bbd4ae8",
+        "order": 1,
+        "width": "6",
+        "height": "1",
+        "passthru": true,
+        "decouple": "false",
+        "topic": "esp32/control",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "LED_GAS_ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "LED_GAS_OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 650,
+        "y": 650,
+        "wires": [
+            [
+                "35a3543cd26b9329"
+            ]
+        ]
+    },
+    {
+        "id": "c19e8eb6d693d61a",
+        "type": "ui_switch",
+        "z": "020ab8cccc79a7a4",
+        "name": "Cooling Fan",
+        "label": "🌀 Cooling Fan",
+        "tooltip": "",
+        "group": "d4308d870bbd4ae8",
+        "order": 2,
+        "width": "6",
+        "height": "1",
+        "passthru": true,
+        "decouple": "false",
+        "topic": "esp32/control",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "FAN_ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "FAN_OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 640,
+        "y": 690,
+        "wires": [
+            [
+                "35a3543cd26b9329"
+            ]
+        ]
+    },
+    {
+        "id": "a75709d550c11050",
+        "type": "ui_switch",
+        "z": "020ab8cccc79a7a4",
+        "name": "Alarm LED",
+        "label": "🚨 Alarm LED",
+        "tooltip": "",
+        "group": "d4308d870bbd4ae8",
+        "order": 3,
+        "width": "6",
+        "height": "1",
+        "passthru": true,
+        "decouple": "false",
+        "topic": "esp32/control",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "ALERT_ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "ALERT_OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 640,
+        "y": 730,
+        "wires": [
+            [
+                "35a3543cd26b9329"
+            ]
+        ]
+    },
+    {
+        "id": "72840f37dd257624",
+        "type": "ui_switch",
+        "z": "020ab8cccc79a7a4",
+        "name": "Buzzer",
+        "label": "🔔 Buzzer",
+        "tooltip": "",
+        "group": "d4308d870bbd4ae8",
+        "order": 4,
+        "width": "6",
+        "height": "1",
+        "passthru": true,
+        "decouple": "false",
+        "topic": "esp32/control",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "BUZZER_ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "BUZZER_OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 620,
+        "y": 770,
+        "wires": [
+            [
+                "35a3543cd26b9329"
+            ]
+        ]
+    },
+    {
+        "id": "82842a772a8a3a6a",
+        "type": "ui_switch",
+        "z": "020ab8cccc79a7a4",
+        "name": "Temperature Indicator",
+        "label": "🌡 Temperature Indicator",
+        "tooltip": "",
+        "group": "d4308d870bbd4ae8",
+        "order": 5,
+        "width": "6",
+        "height": "1",
+        "passthru": true,
+        "decouple": "false",
+        "topic": "esp32/control",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "LED_TEMP_ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "LED_TEMP_OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 670,
+        "y": 810,
+        "wires": [
+            [
+                "35a3543cd26b9329"
+            ]
+        ]
+    },
+    {
+        "id": "0b659ad596486a68",
+        "type": "ui_template",
+        "z": "020ab8cccc79a7a4",
+        "group": "d4308d870bbd4ae8",
+        "name": "ESP32 MQTT Connection",
+        "order": 6,
+        "width": "6",
+        "height": "1",
+        "format": "<div class=\"mini-status\">\n  <div>\n    <span class=\"dot\" ng-class=\"msg.payload.online ? 'dot-online' : 'dot-offline'\"></span>\n    <strong>ESP32 / MQTT</strong>\n  </div>\n  <div>{{msg.payload.online ? 'CONNECTED' : 'NO DATA'}}</div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "mini-widget",
+        "x": 950,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e119c600d2402e96",
+        "type": "inject",
+        "z": "020ab8cccc79a7a4",
+        "name": "Write Firebase every 10 s",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "3",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 190,
+        "y": 900,
+        "wires": [
+            [
+                "1257b29bba07785d"
+            ]
+        ]
+    },
+    {
+        "id": "1257b29bba07785d",
+        "type": "function",
+        "z": "020ab8cccc79a7a4",
+        "name": "Firebase Settings + Build JSON",
+        "func": "// 1) Dán URL Realtime Database của bạn vào đây, KHÔNG thêm dấu \"/\" cuối.\nconst DATABASE_URL = \"https://YOUR-PROJECT-default-rtdb.REGION.firebasedatabase.app\";\n\n// 2) Để trống khi đang thử bằng Test mode.\n// Khi đã bật Authentication, dán Firebase ID token vào đây.\nconst FIREBASE_ID_TOKEN = \"\";\n\nif (DATABASE_URL.includes(\"YOUR-PROJECT\")) {\n    node.error(\"Chưa cấu hình DATABASE_URL trong node Firebase Settings\");\n    return [null, null];\n}\n\nconst now = Date.now();\nconst lastData = Number(flow.get(\"lastData\") || 0);\nconst online = lastData > 0 && (now - lastData) <= 15000;\n\nconst temp = Number(flow.get(\"temp\") || 0);\nconst humi = Number(flow.get(\"humi\") || 0);\nconst gas = Number(flow.get(\"gas\") || 0);\nconst smoke = String(flow.get(\"smoke\") || \"NO DATA\").toUpperCase();\n\nconst smokeAlarm =\n    smoke.includes(\"DETECTED\") ||\n    smoke.includes(\"DANGER\") ||\n    smoke.includes(\"ALARM\") ||\n    smoke === \"SMOKE\";\n\nlet status = \"NORMAL\";\nif (!online) status = \"OFFLINE\";\nelse if (temp >= 45 || gas >= 2500 || smokeAlarm) status = \"DANGER\";\nelse if (temp >= 35 || gas >= 1800) status = \"WARNING\";\n\nconst data = {\n    temperature: Number(temp.toFixed(2)),\n    humidity: Number(humi.toFixed(2)),\n    gas_adc: Math.round(gas),\n    smoke: smoke,\n    status: status,\n    online: online,\n    updated_at: {\".sv\": \"timestamp\"}\n};\n\nconst auth = FIREBASE_ID_TOKEN\n    ? \"?auth=\" + encodeURIComponent(FIREBASE_ID_TOKEN) + \"&print=silent\"\n    : \"?print=silent\";\n\nconst latest = {\n    method: \"PUT\",\n    url: DATABASE_URL + \"/factory/latest.json\" + auth,\n    headers: {\"content-type\": \"application/json\"},\n    payload: JSON.stringify(data)\n};\n\nlet history = null;\nif (online) {\n    history = {\n        method: \"POST\",\n        url: DATABASE_URL + \"/factory/history.json\" + auth,\n        headers: {\"content-type\": \"application/json\"},\n        payload: JSON.stringify(data)\n    };\n}\n\nreturn [latest, history];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 900,
+        "wires": [
+            [
+                "3051401b4e4b77b0"
+            ],
+            [
+                "1ea8269b7793bd4a"
+            ]
+        ]
+    },
+    {
+        "id": "3051401b4e4b77b0",
+        "type": "http request",
+        "z": "020ab8cccc79a7a4",
+        "name": "Firebase PUT latest",
+        "method": "use",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 740,
+        "y": 880,
+        "wires": [
+            [
+                "fe577b4e0d2e8de2"
+            ]
+        ]
+    },
+    {
+        "id": "1ea8269b7793bd4a",
+        "type": "http request",
+        "z": "020ab8cccc79a7a4",
+        "name": "Firebase POST history",
+        "method": "use",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 750,
+        "y": 930,
+        "wires": [
+            [
+                "fe577b4e0d2e8de2"
+            ]
+        ]
+    },
+    {
+        "id": "fe577b4e0d2e8de2",
+        "type": "debug",
+        "z": "020ab8cccc79a7a4",
+        "name": "Firebase response",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "statusCode",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1000,
+        "y": 905,
+        "wires": []
+    },
+    {
+        "id": "79343af0fa234625",
+        "type": "ui_template",
+        "z": "020ab8cccc79a7a4",
+        "group": "",
+        "name": "Factory Safety Global CSS",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    * {\n        box-sizing: border-box;\n    }\n\n    :root {\n        --bg-page: #07111f;\n        --bg-page-2: #0b1728;\n        --bg-card: #101e33;\n        --bg-card-2: #0b1627;\n\n        --border: rgba(255, 255, 255, 0.09);\n        --border-hover: rgba(56, 189, 248, 0.35);\n\n        --text-main: #eef6ff;\n        --text-secondary: #a8b7ca;\n        --text-muted: #748399;\n\n        --cyan: #38bdf8;\n        --green: #34d399;\n        --yellow: #fbbf24;\n        --red: #fb7185;\n\n        --toolbar-height: 58px;\n        --card-radius: 16px;\n    }\n\n    html,\n    body,\n    .nr-dashboard-theme,\n    .nr-dashboard-theme md-content {\n        width: 100% !important;\n        min-width: 0 !important;\n        min-height: 100% !important;\n\n        margin: 0 !important;\n        padding: 0 !important;\n\n        color: var(--text-main) !important;\n\n        font-family:\n            \"Segoe UI\",\n            Roboto,\n            Arial,\n            sans-serif !important;\n\n        background:\n            radial-gradient(circle at 10% 0%,\n                rgba(56, 189, 248, 0.07),\n                transparent 35%),\n            radial-gradient(circle at 100% 100%,\n                rgba(96, 165, 250, 0.05),\n                transparent 42%),\n            linear-gradient(155deg,\n                var(--bg-page),\n                var(--bg-page-2)) !important;\n\n        background-color:\n            var(--bg-page) !important;\n    }\n\n    body,\n    .nr-dashboard-theme md-content {\n        overflow-x: hidden !important;\n    }\n\n    /* =====================================================\n   THANH TIÊU ĐỀ\n   ===================================================== */\n\n    .nr-dashboard-theme md-toolbar {\n        min-height:\n            var(--toolbar-height) !important;\n\n        color: #ffffff !important;\n\n        background:\n            linear-gradient(90deg,\n                #078fc1,\n                #079fd0) !important;\n\n        border-bottom:\n            1px solid rgba(255, 255, 255, 0.14) !important;\n\n        box-shadow:\n            0 5px 18px rgba(0, 0, 0, 0.36) !important;\n    }\n\n    .nr-dashboard-theme md-toolbar .md-toolbar-tools {\n        min-height:\n            var(--toolbar-height) !important;\n\n        padding:\n            0 42px !important;\n\n        color: #ffffff !important;\n\n        font-size: 18px !important;\n        font-weight: 650 !important;\n        letter-spacing: 0.2px !important;\n    }\n\n    /* =====================================================\n   SIDEBAR\n   ===================================================== */\n\n    .nr-dashboard-theme md-sidenav {\n        color: var(--text-main) !important;\n\n        background:\n            linear-gradient(180deg,\n                #081321,\n                #0b1728) !important;\n\n        border-right:\n            1px solid rgba(255, 255, 255, 0.07) !important;\n    }\n\n    .nr-dashboard-theme md-sidenav md-list-item {\n        color:\n            var(--text-secondary) !important;\n    }\n\n    .nr-dashboard-theme md-sidenav md-list-item:hover {\n        color: #ffffff !important;\n\n        background:\n            rgba(56, 189, 248, 0.09) !important;\n    }\n\n    .nr-dashboard-theme md-sidenav .selected,\n\n    .nr-dashboard-theme md-sidenav .md-button.selected {\n        color: #ffffff !important;\n\n        background:\n            rgba(56, 189, 248, 0.14) !important;\n\n        border-right:\n            3px solid var(--cyan) !important;\n    }\n\n    /* =====================================================\n   LAYOUT\n   ===================================================== */\n\n    .nr-dashboard-layout {\n        width: 100% !important;\n        max-width: none !important;\n\n        min-height:\n            calc(100vh - var(--toolbar-height)) !important;\n\n        margin: 0 auto !important;\n        padding: 6px 8px 24px !important;\n\n        background:\n            transparent !important;\n    }\n\n    .nr-dashboard-theme .gridster,\n    .nr-dashboard-theme .gridster-loaded {\n        background:\n            transparent !important;\n\n        background-color:\n            transparent !important;\n    }\n\n    /*\n   Chỉ đổi màu nền grid item.\n   Không chỉnh width hoặc height để tránh vỡ layout.\n*/\n\n    .nr-dashboard-theme .gridster-item {\n        background:\n            var(--bg-page) !important;\n\n        background-color:\n            var(--bg-page) !important;\n\n        border: 0 !important;\n        box-shadow: none !important;\n    }\n\n    /* =====================================================\n   CARD WIDGET\n   ===================================================== */\n\n    .nr-dashboard-theme .gridster-item>md-card,\n\n    .nr-dashboard-theme md-card.nr-dashboard-cardpanel,\n\n    .nr-dashboard-theme .nr-dashboard-cardpanel,\n\n    .nr-dashboard-theme .nr-dashboard-cardcontainer>md-card {\n        color:\n            var(--text-main) !important;\n\n        background:\n            linear-gradient(155deg,\n                rgba(255, 255, 255, 0.035),\n                transparent 42%),\n            linear-gradient(150deg,\n                var(--bg-card),\n                var(--bg-card-2)) !important;\n\n        background-color:\n            var(--bg-card) !important;\n\n        border:\n            1px solid var(--border) !important;\n\n        border-radius:\n            var(--card-radius) !important;\n\n        box-shadow:\n            inset 0 1px 0 rgba(255, 255, 255, 0.035),\n            0 10px 24px rgba(0, 0, 0, 0.28) !important;\n\n        overflow: hidden !important;\n    }\n\n    .nr-dashboard-theme .gridster-item>md-card:hover,\n\n    .nr-dashboard-theme md-card.nr-dashboard-cardpanel:hover {\n        border-color:\n            var(--border-hover) !important;\n\n        box-shadow:\n            inset 0 1px 0 rgba(255, 255, 255, 0.04),\n            0 14px 30px rgba(0, 0, 0, 0.38) !important;\n    }\n\n    /* =====================================================\n   XÓA TOÀN BỘ NỀN TRẮNG BÊN TRONG CARD\n   ===================================================== */\n\n    .nr-dashboard-theme md-card-title,\n\n    .nr-dashboard-theme md-card-content,\n\n    .nr-dashboard-theme .nr-dashboard-cardtitle,\n\n    .nr-dashboard-theme .nr-dashboard-cardcontainer,\n\n    .nr-dashboard-theme .md-whiteframe-1dp,\n\n    .nr-dashboard-theme .md-whiteframe-2dp,\n\n    .nr-dashboard-theme .md-whiteframe-3dp {\n        background:\n            transparent !important;\n\n        background-color:\n            transparent !important;\n\n        border: 0 !important;\n        box-shadow: none !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-cardcontainer {\n        padding: 2px !important;\n    }\n\n    .nr-dashboard-theme md-card-title {\n        min-height: 38px !important;\n\n        padding:\n            8px 12px 4px !important;\n    }\n\n    .nr-dashboard-theme md-card-title,\n\n    .nr-dashboard-theme md-card-title span,\n\n    .nr-dashboard-theme .nr-dashboard-cardtitle {\n        color:\n            var(--text-main) !important;\n\n        opacity: 1 !important;\n\n        font-size: 14px !important;\n        font-weight: 600 !important;\n    }\n\n    .nr-dashboard-theme md-card-content {\n        color:\n            var(--text-main) !important;\n    }\n\n    /* =====================================================\n   WIDGET BÊN TRONG\n   ===================================================== */\n\n    .nr-dashboard-theme .nr-dashboard-gauge,\n\n    .nr-dashboard-theme .nr-dashboard-chart,\n\n    .nr-dashboard-theme .nr-dashboard-switch,\n\n    .nr-dashboard-theme .nr-dashboard-text,\n\n    .nr-dashboard-theme .nr-dashboard-template {\n        color:\n            var(--text-main) !important;\n\n        background:\n            transparent !important;\n\n        background-color:\n            transparent !important;\n\n        border: 0 !important;\n        box-shadow: none !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-template>div {\n        color:\n            var(--text-main) !important;\n\n        background:\n            transparent !important;\n\n        background-color:\n            transparent !important;\n    }\n\n    /* =====================================================\n   GAUGE\n   ===================================================== */\n\n    .nr-dashboard-theme .nr-dashboard-gauge {\n        padding: 5px !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-gauge text {\n        fill:\n            var(--text-secondary) !important;\n\n        font-weight: 600 !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-gauge .value text {\n        fill: #ffffff !important;\n\n        font-size: 28px !important;\n        font-weight: 800 !important;\n\n        text-shadow:\n            0 0 15px rgba(56, 189, 248, 0.30);\n    }\n\n    /* =====================================================\n   CHART\n   ===================================================== */\n\n    .nr-dashboard-theme .nr-dashboard-chart {\n        padding:\n            2px 8px 8px !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-chart>div,\n\n    .nr-dashboard-theme .nr-dashboard-chart svg,\n\n    .nr-dashboard-theme .nr-dashboard-chart canvas {\n        max-width: 100% !important;\n\n        background:\n            transparent !important;\n\n        background-color:\n            transparent !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-chart text {\n        fill: #8798ad !important;\n\n        font-size: 10px !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-chart .grid line,\n\n    .nr-dashboard-theme .nr-dashboard-chart .tick line {\n        stroke:\n            rgba(255, 255, 255, 0.07) !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-chart .domain {\n        stroke:\n            rgba(255, 255, 255, 0.12) !important;\n    }\n\n    /* =====================================================\n   SWITCH\n   ===================================================== */\n\n    .nr-dashboard-theme .nr-dashboard-switch {\n        min-height: 44px !important;\n\n        margin: 0 !important;\n        padding: 0 13px !important;\n\n        color:\n            var(--text-main) !important;\n\n        background:\n            linear-gradient(90deg,\n                rgba(255, 255, 255, 0.025),\n                transparent),\n            var(--bg-card-2) !important;\n\n        border:\n            1px solid rgba(255, 255, 255, 0.06) !important;\n\n        border-radius:\n            13px !important;\n\n        box-shadow:\n            0 5px 14px rgba(0, 0, 0, 0.16) !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-switch label,\n\n    .nr-dashboard-theme .nr-dashboard-switch span {\n        color:\n            var(--text-main) !important;\n\n        opacity: 1 !important;\n\n        font-size: 13px !important;\n        font-weight: 600 !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-switch md-switch .md-bar {\n        background:\n            #3a4759 !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-switch md-switch .md-thumb {\n        background:\n            #cbd5e1 !important;\n\n        box-shadow:\n            0 1px 4px rgba(0, 0, 0, 0.42) !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-switch md-switch.md-checked .md-bar {\n        background:\n            rgba(52, 211, 153, 0.42) !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-switch md-switch.md-checked .md-thumb {\n        background:\n            var(--green) !important;\n\n        box-shadow:\n            0 0 10px rgba(52, 211, 153, 0.72) !important;\n    }\n\n    /* =====================================================\n   TEXT STATUS\n   ===================================================== */\n\n    .nr-dashboard-theme .nr-dashboard-text {\n        min-height: 44px !important;\n\n        padding:\n            7px 10px !important;\n\n        color:\n            var(--text-main) !important;\n\n        background:\n            linear-gradient(150deg,\n                var(--bg-card),\n                var(--bg-card-2)) !important;\n\n        border:\n            1px solid var(--border) !important;\n\n        border-radius:\n            13px !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-text p,\n\n    .nr-dashboard-theme .nr-dashboard-text span,\n\n    .nr-dashboard-theme .nr-dashboard-text label {\n        color:\n            var(--text-main) !important;\n\n        opacity: 1 !important;\n    }\n\n    /* =====================================================\n   BUTTON\n   ===================================================== */\n\n    .nr-dashboard-theme .nr-dashboard-button button,\n\n    .nr-dashboard-theme .nr-dashboard-button .md-button {\n        color: #ffffff !important;\n\n        background:\n            linear-gradient(135deg,\n                #0ea5e9,\n                #2563eb) !important;\n\n        border-radius:\n            11px !important;\n\n        box-shadow:\n            0 7px 18px rgba(37, 99, 235, 0.25) !important;\n    }\n\n    /* =====================================================\n   INPUT\n   ===================================================== */\n\n    .nr-dashboard-theme input,\n    .nr-dashboard-theme textarea,\n    .nr-dashboard-theme md-select,\n    .nr-dashboard-theme .md-select-value {\n        color:\n            var(--text-main) !important;\n    }\n\n    .nr-dashboard-theme input,\n    .nr-dashboard-theme textarea {\n        background:\n            rgba(255, 255, 255, 0.035) !important;\n\n        border-radius:\n            8px !important;\n    }\n\n    /* =====================================================\n   SCROLLBAR\n   ===================================================== */\n\n    ::-webkit-scrollbar {\n        width: 8px;\n        height: 8px;\n    }\n\n    ::-webkit-scrollbar-track {\n        background:\n            var(--bg-page);\n    }\n\n    ::-webkit-scrollbar-thumb {\n        background: #334155;\n\n        border-radius: 10px;\n    }\n\n    ::-webkit-scrollbar-thumb:hover {\n        background: #475569;\n    }\n\n    /* =====================================================\n   MÀN HÌNH 1920 x 1080\n   ===================================================== */\n\n    @media (min-width: 1700px) and (max-width: 2299px) and (min-height: 850px) {\n\n        :root {\n            --toolbar-height: 58px;\n            --card-radius: 15px;\n        }\n\n        .nr-dashboard-layout {\n            padding:\n                5px 7px 18px !important;\n        }\n\n        .nr-dashboard-theme md-toolbar .md-toolbar-tools {\n            min-height:\n                58px !important;\n\n            padding:\n                0 42px !important;\n\n            font-size:\n                18px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-cardcontainer {\n            padding:\n                2px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-gauge .value text {\n            font-size:\n                28px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-switch {\n            min-height:\n                44px !important;\n        }\n    }\n\n    /* =====================================================\n   MÀN HÌNH 2560 x 1600\n   ===================================================== */\n\n    @media (min-width: 2300px) and (min-height: 1400px) {\n\n        :root {\n            --toolbar-height: 72px;\n            --card-radius: 21px;\n        }\n\n        .nr-dashboard-layout {\n            padding:\n                16px 22px 30px !important;\n        }\n\n        .nr-dashboard-theme md-toolbar .md-toolbar-tools {\n            min-height:\n                72px !important;\n\n            padding:\n                0 52px !important;\n\n            font-size:\n                23px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-cardcontainer {\n            padding:\n                5px !important;\n        }\n\n        .nr-dashboard-theme md-card-title {\n            min-height:\n                48px !important;\n\n            padding:\n                12px 16px 5px !important;\n        }\n\n        .nr-dashboard-theme md-card-title,\n\n        .nr-dashboard-theme md-card-title span {\n            font-size:\n                18px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-gauge .value text {\n            font-size:\n                37px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-gauge text {\n            font-size:\n                15px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-chart text {\n            font-size:\n                13px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-switch {\n            min-height:\n                58px !important;\n\n            padding:\n                0 18px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-switch label,\n\n        .nr-dashboard-theme .nr-dashboard-switch span {\n            font-size:\n                16px !important;\n        }\n\n        .nr-dashboard-theme .nr-dashboard-text {\n            min-height:\n                58px !important;\n\n            font-size:\n                16px !important;\n        }\n    }\n\n    /* =====================================================\n   MÀN HÌNH NHỎ\n   ===================================================== */\n\n    @media (max-width: 1100px) {\n\n        .nr-dashboard-layout {\n            padding:\n                5px !important;\n        }\n\n        .nr-dashboard-theme md-toolbar .md-toolbar-tools {\n            padding:\n                0 12px !important;\n\n            font-size:\n                14px !important;\n        }\n    }\n</style>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "global",
+        "className": "",
+        "x": 200,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8ab88c36cf884f02",
+        "type": "serial in",
+        "z": "0ed1e141e677413e",
+        "name": "Receive CC2530 JSON",
+        "serial": "ca52a72c2f393b5f",
+        "x": 170,
+        "y": 160,
+        "wires": [
+            [
+                "eaf5b6d5c50a45ec",
+                "5a512eb19c0a470e"
+            ]
+        ]
+    },
+    {
+        "id": "eaf5b6d5c50a45ec",
+        "type": "json",
+        "z": "0ed1e141e677413e",
+        "name": "Parse JSON",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 390,
+        "y": 140,
+        "wires": [
+            [
+                "9715c2a3d17349cf"
+            ]
+        ]
+    },
+    {
+        "id": "9715c2a3d17349cf",
+        "type": "function",
+        "z": "0ed1e141e677413e",
+        "name": "Publish sensor topics",
+        "func": "const d = msg.payload;\n\nif (!d || typeof d !== \"object\") {\n    return [null, null, null, null, null, null];\n}\n\nconst temp = d.temperature === null\n    ? null\n    : {topic:\"esp32/temp\", payload:Number(d.temperature)};\n\nconst humi = d.humidity === null\n    ? null\n    : {topic:\"esp32/humi\", payload:Number(d.humidity)};\n\nconst gas = {\n    topic:\"esp32/gas\",\n    payload:Number(d.gas_adc)\n};\n\nconst smoke = {\n    topic:\"esp32/smoke\",\n    payload:String(d.smoke || \"NORMAL\")\n};\n\nconst status = {\n    topic:\"esp32/status\",\n    payload:String(d.status || \"NORMAL\")\n};\n\nconst outputs = {\n    topic:\"esp32/outputs\",\n    payload:JSON.stringify({\n        alert:Boolean(d.alert),\n        led_temp:Boolean(d.led_temp),\n        led_gas:Boolean(d.led_gas),\n        buzzer:Boolean(d.buzzer),\n        fan:Boolean(d.fan),\n        uptime_ms:Number(d.uptime_ms || 0)\n    })\n};\n\nreturn [temp, humi, gas, smoke, status, outputs];",
+        "outputs": 6,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 140,
+        "wires": [
+            [
+                "53c7eb5d82014bd4"
+            ],
+            [
+                "a506cc3e485c4c4b"
+            ],
+            [
+                "1730a5e965b74af3"
+            ],
+            [
+                "b401e07dcedd40a4"
+            ],
+            [
+                "5c78f9dceac5441d"
+            ],
+            [
+                "9d8bb8edb54a4c40"
+            ]
+        ]
+    },
+    {
+        "id": "53c7eb5d82014bd4",
+        "type": "mqtt out",
+        "z": "0ed1e141e677413e",
+        "name": "MQTT Temperature",
+        "topic": "",
+        "qos": "0",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "afad42b9d8fe4cd3",
+        "x": 900,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "a506cc3e485c4c4b",
+        "type": "mqtt out",
+        "z": "0ed1e141e677413e",
+        "name": "MQTT Humidity",
+        "topic": "",
+        "qos": "0",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "afad42b9d8fe4cd3",
+        "x": 890,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "1730a5e965b74af3",
+        "type": "mqtt out",
+        "z": "0ed1e141e677413e",
+        "name": "MQTT Gas",
+        "topic": "",
+        "qos": "0",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "afad42b9d8fe4cd3",
+        "x": 880,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "b401e07dcedd40a4",
+        "type": "mqtt out",
+        "z": "0ed1e141e677413e",
+        "name": "MQTT Smoke",
+        "topic": "",
+        "qos": "0",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "afad42b9d8fe4cd3",
+        "x": 890,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "5c78f9dceac5441d",
+        "type": "mqtt out",
+        "z": "0ed1e141e677413e",
+        "name": "MQTT Status",
+        "topic": "",
+        "qos": "0",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "afad42b9d8fe4cd3",
+        "x": 890,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "9d8bb8edb54a4c40",
+        "type": "mqtt out",
+        "z": "0ed1e141e677413e",
+        "name": "MQTT Output State",
+        "topic": "",
+        "qos": "0",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "afad42b9d8fe4cd3",
+        "x": 910,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "5a512eb19c0a470e",
+        "type": "debug",
+        "z": "0ed1e141e677413e",
+        "name": "Raw Zigbee RX",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 390,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "2b9e1ad662ca4320",
+        "type": "mqtt in",
+        "z": "0ed1e141e677413e",
+        "name": "Dashboard Control",
+        "topic": "esp32/control",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "afad42b9d8fe4cd3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 180,
+        "y": 360,
+        "wires": [
+            [
+                "6b8f869e1d0640f8"
+            ]
+        ]
+    },
+    {
+        "id": "6b8f869e1d0640f8",
+        "type": "function",
+        "z": "0ed1e141e677413e",
+        "name": "Format Zigbee command",
+        "func": "const command = String(msg.payload || \"\").trim();\n\nif (!command) {\n    return null;\n}\n\nmsg.payload = \"CMD:\" + command + \"\\n\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 360,
+        "wires": [
+            [
+                "ed298ac2c4634aa2",
+                "f9379559af784cbf"
+            ]
+        ]
+    },
+    {
+        "id": "ed298ac2c4634aa2",
+        "type": "serial out",
+        "z": "0ed1e141e677413e",
+        "name": "Send command to CC2530",
+        "serial": "ca52a72c2f393b5f",
+        "x": 720,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "f9379559af784cbf",
+        "type": "debug",
+        "z": "0ed1e141e677413e",
+        "name": "Zigbee command TX",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 390,
+        "wires": []
+    },
+    {
+        "id": "0de919b996133e41",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-serialport": "2.0.3"
+        }
+    }
+]

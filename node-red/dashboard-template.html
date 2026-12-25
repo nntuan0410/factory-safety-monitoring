@@ -1,0 +1,1135 @@
+<style>
+:root{
+  --fs-bg:#07111f;
+  --fs-bg2:#0b1728;
+  --fs-card:#101e33;
+  --fs-card2:#0b1627;
+  --fs-line:rgba(255,255,255,.08);
+  --fs-text:#eef6ff;
+  --fs-muted:#8fa2bb;
+  --fs-cyan:#38bdf8;
+  --fs-blue:#60a5fa;
+  --fs-green:#34d399;
+  --fs-yellow:#fbbf24;
+  --fs-red:#fb7185;
+  --fs-radius:18px;
+  --fs-gap:14px;
+}
+
+*{box-sizing:border-box}
+
+.fs-app{
+  width:100%;
+  min-height:calc(100vh - 72px);
+  padding:16px;
+  color:var(--fs-text);
+  font-family:"Segoe UI",Roboto,Arial,sans-serif;
+  background:
+    radial-gradient(circle at 10% 0%,rgba(56,189,248,.08),transparent 34%),
+    radial-gradient(circle at 100% 100%,rgba(96,165,250,.07),transparent 38%),
+    linear-gradient(155deg,var(--fs-bg),var(--fs-bg2));
+}
+
+.fs-header{
+  min-height:64px;
+  padding:0 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:var(--fs-gap);
+  border:1px solid var(--fs-line);
+  border-radius:var(--fs-radius);
+  background:linear-gradient(135deg,rgba(17,30,51,.96),rgba(8,24,42,.96));
+  box-shadow:0 14px 32px rgba(0,0,0,.24);
+}
+
+.fs-brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:0;
+}
+
+.fs-brand-icon{
+  width:40px;
+  height:40px;
+  display:grid;
+  place-items:center;
+  flex:0 0 auto;
+  border-radius:12px;
+  background:linear-gradient(135deg,#0ea5e9,#2563eb);
+  box-shadow:0 0 22px rgba(56,189,248,.30);
+  font-size:20px;
+}
+
+.fs-brand h1{
+  margin:0;
+  font-size:20px;
+  line-height:1.1;
+  font-weight:800;
+  letter-spacing:.2px;
+}
+
+.fs-brand p{
+  margin:4px 0 0;
+  color:var(--fs-muted);
+  font-size:12px;
+}
+
+.fs-online{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  padding:9px 12px;
+  flex:0 0 auto;
+  color:#d9fff0;
+  border:1px solid rgba(52,211,153,.32);
+  border-radius:999px;
+  background:rgba(52,211,153,.09);
+  font-size:12px;
+  font-weight:800;
+}
+
+.fs-online.offline{
+  color:#ffd9df;
+  border-color:rgba(251,113,133,.30);
+  background:rgba(251,113,133,.08);
+}
+
+.fs-dot{
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--fs-green);
+  box-shadow:0 0 12px rgba(52,211,153,.9);
+}
+
+.fs-online.offline .fs-dot{
+  background:var(--fs-red);
+  box-shadow:0 0 12px rgba(251,113,133,.75);
+}
+
+.fs-grid{
+  display:grid;
+  grid-template-columns:repeat(12,minmax(0,1fr));
+  grid-auto-flow:dense;
+  gap:var(--fs-gap);
+}
+
+.fs-card{
+  min-width:0;
+  position:relative;
+  overflow:hidden;
+  border:1px solid var(--fs-line);
+  border-radius:var(--fs-radius);
+  background:
+    linear-gradient(155deg,rgba(255,255,255,.035),rgba(255,255,255,0) 42%),
+    linear-gradient(150deg,var(--fs-card),var(--fs-card2));
+  box-shadow:0 16px 34px rgba(0,0,0,.28);
+}
+
+.fs-card::before{
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(56,189,248,.55),transparent);
+  pointer-events:none;
+}
+
+.fs-card-head{
+  min-height:48px;
+  padding:13px 15px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  border-bottom:1px solid rgba(255,255,255,.055);
+}
+
+.fs-card-title{
+  color:#f7fbff;
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:.2px;
+}
+
+.fs-card-sub{
+  color:var(--fs-muted);
+  font-size:11px;
+}
+
+.fs-overview{
+  grid-column:span 3;
+  grid-row:span 2;
+  padding:18px;
+  min-height:328px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.fs-overview-title{
+  font-size:18px;
+  font-weight:850;
+  line-height:1.25;
+}
+
+.fs-state{
+  margin:12px 0;
+  padding:13px 14px;
+  text-align:center;
+  border-radius:12px;
+  font-size:19px;
+  font-weight:900;
+  letter-spacing:.7px;
+  border:1px solid rgba(52,211,153,.35);
+  color:#bbf7d0;
+  background:rgba(52,211,153,.10);
+}
+
+.fs-state.warning{
+  color:#fde68a;
+  border-color:rgba(251,191,36,.38);
+  background:rgba(251,191,36,.10);
+}
+
+.fs-state.danger{
+  color:#fecdd3;
+  border-color:rgba(251,113,133,.42);
+  background:rgba(251,113,133,.12);
+  animation:fsPulse 1.1s infinite;
+}
+
+.fs-state.offline{
+  color:#cbd5e1;
+  border-color:rgba(148,163,184,.28);
+  background:rgba(100,116,139,.12);
+}
+
+.fs-metrics{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px;
+}
+
+.fs-metric{
+  min-width:0;
+  padding:10px;
+  border:1px solid rgba(255,255,255,.055);
+  border-radius:11px;
+  background:rgba(255,255,255,.025);
+}
+
+.fs-label{
+  color:var(--fs-muted);
+  font-size:10px;
+  font-weight:750;
+  text-transform:uppercase;
+  letter-spacing:.5px;
+}
+
+.fs-value{
+  margin-top:4px;
+  overflow:hidden;
+  color:#fff;
+  font-size:16px;
+  font-weight:850;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.fs-footer{
+  margin-top:12px;
+  padding-top:11px;
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+  color:var(--fs-muted);
+  border-top:1px solid rgba(255,255,255,.055);
+  font-size:10.5px;
+}
+
+.fs-gauge-card{
+  grid-column:span 3;
+  min-height:208px;
+}
+
+.fs-gauge-wrap{
+  height:156px;
+  display:grid;
+  place-items:center;
+}
+
+.fs-gauge{
+  --value:0;
+  --gauge-color:var(--fs-cyan);
+  width:132px;
+  aspect-ratio:1;
+  position:relative;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:
+    radial-gradient(circle at center,var(--fs-card2) 0 58%,transparent 59%),
+    conic-gradient(
+      var(--gauge-color) calc(var(--value) * 1%),
+      rgba(255,255,255,.08) 0
+    );
+  box-shadow:0 0 26px color-mix(in srgb,var(--gauge-color) 25%,transparent);
+  transform:rotate(-90deg);
+}
+
+.fs-gauge::after{
+  content:"";
+  position:absolute;
+  inset:12px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.055);
+}
+
+.fs-gauge-text{
+  position:relative;
+  z-index:2;
+  transform:rotate(90deg);
+  text-align:center;
+}
+
+.fs-gauge-number{
+  color:#fff;
+  font-size:28px;
+  font-weight:900;
+  line-height:1;
+}
+
+.fs-gauge-unit{
+  margin-top:5px;
+  color:var(--fs-muted);
+  font-size:11px;
+}
+
+.fs-chart{
+  grid-column:span 6;
+  min-height:252px;
+}
+
+.fs-chart-body{
+  padding:12px 14px 14px;
+}
+
+.fs-chart svg{
+  width:100%;
+  height:178px;
+  display:block;
+  overflow:visible;
+}
+
+.fs-chart-grid{
+  stroke:rgba(255,255,255,.07);
+  stroke-width:1;
+}
+
+.fs-chart-line{
+  fill:none;
+  stroke:var(--fs-cyan);
+  stroke-width:3;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  filter:drop-shadow(0 0 5px rgba(56,189,248,.45));
+}
+
+.fs-chart-line.humidity{
+  stroke:var(--fs-green);
+  filter:drop-shadow(0 0 5px rgba(52,211,153,.40));
+}
+
+.fs-chart-line.gas{
+  stroke:var(--fs-yellow);
+  filter:drop-shadow(0 0 5px rgba(251,191,36,.38));
+}
+
+.fs-controls{
+  grid-column:span 6;
+  min-height:252px;
+}
+
+.fs-control-list{
+  padding:10px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px;
+}
+
+.fs-control{
+  min-height:56px;
+  padding:10px 12px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:13px;
+  background:rgba(255,255,255,.025);
+}
+
+.fs-control-name{
+  min-width:0;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:#eaf2fb;
+  font-size:12px;
+  font-weight:750;
+}
+
+.fs-control-icon{
+  width:30px;
+  height:30px;
+  display:grid;
+  place-items:center;
+  flex:0 0 auto;
+  border-radius:9px;
+  color:#dff5ff;
+  background:rgba(56,189,248,.11);
+}
+
+.fs-switch{
+  width:44px;
+  height:24px;
+  position:relative;
+  flex:0 0 auto;
+  border:0;
+  border-radius:999px;
+  background:#354257;
+  cursor:pointer;
+  transition:.2s ease;
+}
+
+.fs-switch::after{
+  content:"";
+  width:18px;
+  height:18px;
+  position:absolute;
+  top:3px;
+  left:3px;
+  border-radius:50%;
+  background:#d9e2ec;
+  box-shadow:0 2px 7px rgba(0,0,0,.45);
+  transition:.2s ease;
+}
+
+.fs-switch.active{
+  background:rgba(52,211,153,.46);
+  box-shadow:0 0 14px rgba(52,211,153,.20);
+}
+
+.fs-switch.active::after{
+  left:23px;
+  background:var(--fs-green);
+  box-shadow:0 0 10px rgba(52,211,153,.75);
+}
+
+.fs-status-card{
+  grid-column:span 6;
+  min-height:100px;
+  padding:14px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+}
+
+.fs-mini{
+  min-width:0;
+  padding:11px;
+  border:1px solid rgba(255,255,255,.055);
+  border-radius:12px;
+  background:rgba(255,255,255,.025);
+}
+
+.fs-mini-row{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:var(--fs-muted);
+  font-size:11px;
+  font-weight:750;
+}
+
+.fs-mini-value{
+  margin-top:7px;
+  overflow:hidden;
+  color:#fff;
+  font-size:14px;
+  font-weight:850;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.fs-led{
+  width:9px;
+  height:9px;
+  flex:0 0 auto;
+  border-radius:50%;
+  background:#64748b;
+}
+
+.fs-led.on{
+  background:var(--fs-green);
+  box-shadow:0 0 10px rgba(52,211,153,.8);
+}
+
+@keyframes fsPulse{
+  0%,100%{opacity:1}
+  50%{opacity:.55}
+}
+
+/* 1920 x 1080 */
+@media (min-width:1700px) and (max-width:2299px){
+  .fs-app{padding:14px}
+  .fs-grid{gap:12px}
+  .fs-header{min-height:60px;margin-bottom:12px}
+  .fs-overview{min-height:316px}
+  .fs-gauge-card{min-height:202px}
+  .fs-chart,.fs-controls{min-height:238px}
+  .fs-chart svg{height:164px}
+}
+
+/* 2560 x 1600 */
+@media (min-width:2300px) and (min-height:1400px){
+  :root{
+    --fs-gap:20px;
+    --fs-radius:22px;
+  }
+
+  .fs-app{
+    padding:24px 30px 34px;
+  }
+
+  .fs-header{
+    min-height:78px;
+    padding:0 26px;
+  }
+
+  .fs-brand-icon{
+    width:48px;
+    height:48px;
+    font-size:24px;
+  }
+
+  .fs-brand h1{font-size:25px}
+  .fs-brand p{font-size:14px}
+  .fs-online{padding:11px 15px;font-size:14px}
+
+  .fs-overview{
+    min-height:404px;
+    padding:24px;
+  }
+
+  .fs-overview-title{font-size:23px}
+  .fs-state{padding:16px;font-size:24px}
+  .fs-metrics{gap:12px}
+  .fs-metric{padding:14px}
+  .fs-label{font-size:12px}
+  .fs-value{font-size:20px}
+  .fs-footer{font-size:13px}
+
+  .fs-card-head{
+    min-height:60px;
+    padding:17px 19px;
+  }
+
+  .fs-card-title{font-size:16px}
+  .fs-card-sub{font-size:13px}
+
+  .fs-gauge-card{min-height:264px}
+  .fs-gauge-wrap{height:200px}
+  .fs-gauge{width:164px}
+  .fs-gauge-number{font-size:36px}
+  .fs-gauge-unit{font-size:14px}
+
+  .fs-chart,.fs-controls{min-height:322px}
+  .fs-chart svg{height:235px}
+
+  .fs-control-list{padding:14px;gap:12px}
+  .fs-control{min-height:72px;padding:14px 16px}
+  .fs-control-name{font-size:15px}
+  .fs-control-icon{width:38px;height:38px;font-size:18px}
+
+  .fs-switch{width:54px;height:30px}
+  .fs-switch::after{width:22px;height:22px;top:4px;left:4px}
+  .fs-switch.active::after{left:28px}
+
+  .fs-status-card{
+    min-height:132px;
+    padding:18px;
+    gap:14px;
+  }
+
+  .fs-mini{padding:15px}
+  .fs-mini-row{font-size:13px}
+  .fs-mini-value{font-size:18px}
+}
+
+/* Tablet / cửa sổ hẹp */
+@media (max-width:1200px){
+  .fs-overview{grid-column:span 6}
+  .fs-gauge-card{grid-column:span 3}
+  .fs-chart,.fs-controls,.fs-status-card{grid-column:span 12}
+}
+
+@media (max-width:760px){
+  .fs-app{padding:8px}
+  .fs-header{
+    padding:12px;
+    align-items:flex-start;
+    flex-direction:column;
+  }
+  .fs-online{align-self:flex-start}
+  .fs-overview,
+  .fs-gauge-card,
+  .fs-chart,
+  .fs-controls,
+  .fs-status-card{
+    grid-column:span 12;
+  }
+  .fs-control-list,
+  .fs-status-card{
+    grid-template-columns:1fr;
+  }
+  .fs-chart svg{height:150px}
+}
+</style>
+
+<div class="fs-app" id="fsApp">
+  <header class="fs-header">
+    <div class="fs-brand">
+      <div class="fs-brand-icon">🏭</div>
+      <div>
+        <h1>Factory Safety Monitoring System</h1>
+        <p>ESP32 · SHT31 · MQ2 · CC2530 Zigbee · Node-RED</p>
+      </div>
+    </div>
+    <div class="fs-online offline" id="fsConnection">
+      <span class="fs-dot"></span>
+      <span id="fsConnectionText">WAITING FOR DATA</span>
+    </div>
+  </header>
+
+  <main class="fs-grid">
+    <section class="fs-card fs-overview">
+      <div>
+        <div class="fs-overview-title">Zone 1 Safety Overview</div>
+        <div class="fs-state offline" id="fsState">OFFLINE</div>
+      </div>
+
+      <div class="fs-metrics">
+        <div class="fs-metric">
+          <div class="fs-label">Temperature</div>
+          <div class="fs-value" id="fsTempMini">-- °C</div>
+        </div>
+        <div class="fs-metric">
+          <div class="fs-label">Humidity</div>
+          <div class="fs-value" id="fsHumiMini">-- %</div>
+        </div>
+        <div class="fs-metric">
+          <div class="fs-label">Gas ADC</div>
+          <div class="fs-value" id="fsGasMini">--</div>
+        </div>
+        <div class="fs-metric">
+          <div class="fs-label">Smoke</div>
+          <div class="fs-value" id="fsSmokeMini">--</div>
+        </div>
+      </div>
+
+      <div class="fs-footer">
+        <span id="fsLastUpdate">No data received</span>
+        <span id="fsUptime">Uptime: --</span>
+      </div>
+    </section>
+
+    <section class="fs-card fs-gauge-card">
+      <div class="fs-card-head">
+        <div>
+          <div class="fs-card-title">🌡 Temperature</div>
+          <div class="fs-card-sub">Warning 40 °C · Critical 45 °C</div>
+        </div>
+      </div>
+      <div class="fs-gauge-wrap">
+        <div class="fs-gauge" id="fsTempGauge" style="--value:0;--gauge-color:#38bdf8">
+          <div class="fs-gauge-text">
+            <div class="fs-gauge-number" id="fsTempValue">--</div>
+            <div class="fs-gauge-unit">°C</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fs-card fs-gauge-card">
+      <div class="fs-card-head">
+        <div>
+          <div class="fs-card-title">💧 Humidity</div>
+          <div class="fs-card-sub">Relative humidity</div>
+        </div>
+      </div>
+      <div class="fs-gauge-wrap">
+        <div class="fs-gauge" id="fsHumiGauge" style="--value:0;--gauge-color:#34d399">
+          <div class="fs-gauge-text">
+            <div class="fs-gauge-number" id="fsHumiValue">--</div>
+            <div class="fs-gauge-unit">%</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fs-card fs-gauge-card">
+      <div class="fs-card-head">
+        <div>
+          <div class="fs-card-title">🔥 MQ2 Gas Level</div>
+          <div class="fs-card-sub">Warning 1800 · Critical 2500 ADC</div>
+        </div>
+      </div>
+      <div class="fs-gauge-wrap">
+        <div class="fs-gauge" id="fsGasGauge" style="--value:0;--gauge-color:#fbbf24">
+          <div class="fs-gauge-text">
+            <div class="fs-gauge-number" id="fsGasValue">--</div>
+            <div class="fs-gauge-unit">ADC</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fs-card fs-chart">
+      <div class="fs-card-head">
+        <div>
+          <div class="fs-card-title">Sensor History</div>
+          <div class="fs-card-sub">Latest 50 samples</div>
+        </div>
+      </div>
+      <div class="fs-chart-body">
+        <svg viewBox="0 0 800 220" preserveAspectRatio="none">
+          <line class="fs-chart-grid" x1="0" y1="55" x2="800" y2="55"></line>
+          <line class="fs-chart-grid" x1="0" y1="110" x2="800" y2="110"></line>
+          <line class="fs-chart-grid" x1="0" y1="165" x2="800" y2="165"></line>
+          <polyline class="fs-chart-line" id="fsTempLine" points=""></polyline>
+          <polyline class="fs-chart-line humidity" id="fsHumiLine" points=""></polyline>
+          <polyline class="fs-chart-line gas" id="fsGasLine" points=""></polyline>
+        </svg>
+      </div>
+    </section>
+
+    <section class="fs-card fs-controls">
+      <div class="fs-card-head">
+        <div>
+          <div class="fs-card-title">Manual Controls</div>
+          <div class="fs-card-sub">Commands are sent to esp32/control</div>
+        </div>
+      </div>
+
+      <div class="fs-control-list">
+        <div class="fs-control">
+          <div class="fs-control-name">
+            <span class="fs-control-icon">🌀</span>
+            Cooling fan
+          </div>
+          <button class="fs-switch" data-output="fan" data-on="FAN_ON" data-off="FAN_OFF" aria-label="Cooling fan"></button>
+        </div>
+
+        <div class="fs-control">
+          <div class="fs-control-name">
+            <span class="fs-control-icon">🚨</span>
+            Alarm LED
+          </div>
+          <button class="fs-switch" data-output="alert" data-on="ALERT_ON" data-off="ALERT_OFF" aria-label="Alarm LED"></button>
+        </div>
+
+        <div class="fs-control">
+          <div class="fs-control-name">
+            <span class="fs-control-icon">🔔</span>
+            Buzzer
+          </div>
+          <button class="fs-switch" data-output="buzzer" data-on="BUZZER_ON" data-off="BUZZER_OFF" aria-label="Buzzer"></button>
+        </div>
+
+        <div class="fs-control">
+          <div class="fs-control-name">
+            <span class="fs-control-icon">🌡</span>
+            Temperature LED
+          </div>
+          <button class="fs-switch" data-output="led_temp" data-on="LED_TEMP_ON" data-off="LED_TEMP_OFF" aria-label="Temperature LED"></button>
+        </div>
+
+        <div class="fs-control">
+          <div class="fs-control-name">
+            <span class="fs-control-icon">🔥</span>
+            Gas indicator
+          </div>
+          <button class="fs-switch" data-output="led_gas" data-on="LED_GAS_ON" data-off="LED_GAS_OFF" aria-label="Gas indicator"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="fs-card fs-status-card">
+      <div class="fs-mini">
+        <div class="fs-mini-row">
+          <span class="fs-led" id="fsSmokeLed"></span>
+          Gas / Smoke
+        </div>
+        <div class="fs-mini-value" id="fsSmokeStatus">WAITING</div>
+      </div>
+
+      <div class="fs-mini">
+        <div class="fs-mini-row">
+          <span class="fs-led" id="fsFanLed"></span>
+          Fan relay
+        </div>
+        <div class="fs-mini-value" id="fsFanStatus">OFF</div>
+      </div>
+
+      <div class="fs-mini">
+        <div class="fs-mini-row">
+          <span class="fs-led" id="fsAlarmLed"></span>
+          Alarm outputs
+        </div>
+        <div class="fs-mini-value" id="fsAlarmStatus">OFF</div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+(function(scope){
+  const state = {
+    temperature:null,
+    humidity:null,
+    gas_adc:null,
+    smoke:"WAITING",
+    status:"OFFLINE",
+    fan:false,
+    alert:false,
+    buzzer:false,
+    led_temp:false,
+    led_gas:false,
+    uptime_ms:null,
+    lastData:0
+  };
+
+  const history = {
+    temperature:[],
+    humidity:[],
+    gas:[]
+  };
+
+  const MAX_POINTS = 50;
+
+  function el(id){
+    return document.getElementById(id);
+  }
+
+  function numberOrNull(value){
+    const n = Number(value);
+    return Number.isFinite(n) ? n : null;
+  }
+
+  function boolValue(value){
+    if(typeof value === "boolean") return value;
+    if(typeof value === "number") return value !== 0;
+    const text = String(value).trim().toLowerCase();
+    return ["true","1","on","yes"].includes(text);
+  }
+
+  function parsePayload(payload){
+    if(typeof payload === "string"){
+      const text = payload.trim();
+      if(text.startsWith("{") && text.endsWith("}")){
+        try{
+          return JSON.parse(text);
+        }catch(error){}
+      }
+    }
+    return payload;
+  }
+
+  function mergeData(data){
+    if(!data || typeof data !== "object") return;
+
+    if(data.temperature !== undefined){
+      state.temperature = numberOrNull(data.temperature);
+    }
+
+    if(data.humidity !== undefined){
+      state.humidity = numberOrNull(data.humidity);
+    }
+
+    if(data.gas_adc !== undefined){
+      state.gas_adc = numberOrNull(data.gas_adc);
+    }
+
+    if(data.gas !== undefined && data.gas_adc === undefined){
+      state.gas_adc = numberOrNull(data.gas);
+    }
+
+    if(data.smoke !== undefined){
+      state.smoke = String(data.smoke);
+    }
+
+    if(data.status !== undefined){
+      state.status = String(data.status).toUpperCase();
+    }
+
+    ["fan","alert","buzzer","led_temp","led_gas"].forEach(function(key){
+      if(data[key] !== undefined){
+        state[key] = boolValue(data[key]);
+      }
+    });
+
+    if(data.uptime_ms !== undefined){
+      state.uptime_ms = numberOrNull(data.uptime_ms);
+    }
+  }
+
+  function handleMessage(msg){
+    if(!msg) return;
+
+    const payload = parsePayload(msg.payload);
+    const topic = String(msg.topic || "");
+
+    if(payload && typeof payload === "object"){
+      mergeData(payload);
+    }else{
+      switch(topic){
+        case "esp32/temp":
+          state.temperature = numberOrNull(payload);
+          break;
+
+        case "esp32/humi":
+          state.humidity = numberOrNull(payload);
+          break;
+
+        case "esp32/gas":
+          state.gas_adc = numberOrNull(payload);
+          break;
+
+        case "esp32/smoke":
+          state.smoke = String(payload);
+          break;
+
+        case "esp32/status":
+          state.status = String(payload).toUpperCase();
+          break;
+
+        case "esp32/outputs":
+          mergeData(parsePayload(payload));
+          break;
+      }
+    }
+
+    state.lastData = Date.now();
+    pushHistory();
+    render();
+  }
+
+  function pushValue(array,value){
+    if(value === null) return;
+    array.push(value);
+    while(array.length > MAX_POINTS){
+      array.shift();
+    }
+  }
+
+  function pushHistory(){
+    pushValue(history.temperature,state.temperature);
+    pushValue(history.humidity,state.humidity);
+    pushValue(history.gas,state.gas_adc);
+  }
+
+  function makePoints(values,min,max){
+    if(!values.length) return "";
+
+    const width = 800;
+    const height = 220;
+    const range = Math.max(1,max - min);
+
+    return values.map(function(value,index){
+      const x = values.length === 1
+        ? 0
+        : index * width / (values.length - 1);
+
+      const normalized = Math.max(0,Math.min(1,(value - min) / range));
+      const y = height - normalized * height;
+
+      return x.toFixed(1) + "," + y.toFixed(1);
+    }).join(" ");
+  }
+
+  function statusClass(status){
+    const text = String(status || "").toUpperCase();
+
+    if(text === "DANGER") return "danger";
+    if(text === "WARNING") return "warning";
+    if(text === "NORMAL") return "";
+    return "offline";
+  }
+
+  function setSwitch(output,value){
+    const button = document.querySelector(
+      '.fs-switch[data-output="' + output + '"]'
+    );
+
+    if(button){
+      button.classList.toggle("active",Boolean(value));
+    }
+  }
+
+  function setLed(id,on){
+    const node = el(id);
+    if(node) node.classList.toggle("on",Boolean(on));
+  }
+
+  function formatUptime(ms){
+    if(!Number.isFinite(ms)) return "--";
+
+    const totalSeconds = Math.floor(ms / 1000);
+    const hours = Math.floor(totalSeconds / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+
+    return [
+      String(hours).padStart(2,"0"),
+      String(minutes).padStart(2,"0"),
+      String(seconds).padStart(2,"0")
+    ].join(":");
+  }
+
+  function render(){
+    const connected = Date.now() - state.lastData < 15000;
+
+    const connection = el("fsConnection");
+    connection.classList.toggle("offline",!connected);
+    el("fsConnectionText").textContent =
+      connected ? "ZIGBEE / MQTT ONLINE" : "WAITING FOR DATA";
+
+    const systemState = connected
+      ? String(state.status || "NORMAL").toUpperCase()
+      : "OFFLINE";
+
+    const stateNode = el("fsState");
+    stateNode.textContent = systemState;
+    stateNode.className = "fs-state " + statusClass(systemState);
+
+    const temp = state.temperature;
+    const humi = state.humidity;
+    const gas = state.gas_adc;
+
+    el("fsTempValue").textContent =
+      temp === null ? "--" : temp.toFixed(1);
+
+    el("fsHumiValue").textContent =
+      humi === null ? "--" : humi.toFixed(1);
+
+    el("fsGasValue").textContent =
+      gas === null ? "--" : String(Math.round(gas));
+
+    el("fsTempMini").textContent =
+      temp === null ? "-- °C" : temp.toFixed(1) + " °C";
+
+    el("fsHumiMini").textContent =
+      humi === null ? "-- %" : humi.toFixed(1) + " %";
+
+    el("fsGasMini").textContent =
+      gas === null ? "--" : String(Math.round(gas));
+
+    el("fsSmokeMini").textContent =
+      String(state.smoke || "--").replaceAll("_"," ");
+
+    el("fsTempGauge").style.setProperty(
+      "--value",
+      temp === null ? 0 : Math.max(0,Math.min(100,temp / 60 * 100))
+    );
+
+    el("fsHumiGauge").style.setProperty(
+      "--value",
+      humi === null ? 0 : Math.max(0,Math.min(100,humi))
+    );
+
+    el("fsGasGauge").style.setProperty(
+      "--value",
+      gas === null ? 0 : Math.max(0,Math.min(100,gas / 4095 * 100))
+    );
+
+    el("fsTempLine").setAttribute(
+      "points",
+      makePoints(history.temperature,0,60)
+    );
+
+    el("fsHumiLine").setAttribute(
+      "points",
+      makePoints(history.humidity,0,100)
+    );
+
+    el("fsGasLine").setAttribute(
+      "points",
+      makePoints(history.gas,0,4095)
+    );
+
+    const smokeDanger =
+      String(state.smoke).toUpperCase().includes("DETECTED") ||
+      String(state.status).toUpperCase() === "DANGER";
+
+    el("fsSmokeStatus").textContent =
+      smokeDanger ? "SMOKE DETECTED" : "SAFE / NORMAL";
+
+    el("fsFanStatus").textContent =
+      state.fan ? "ON" : "OFF";
+
+    el("fsAlarmStatus").textContent =
+      (state.alert || state.buzzer) ? "ACTIVE" : "OFF";
+
+    setLed("fsSmokeLed",smokeDanger);
+    setLed("fsFanLed",state.fan);
+    setLed("fsAlarmLed",state.alert || state.buzzer);
+
+    setSwitch("fan",state.fan);
+    setSwitch("alert",state.alert);
+    setSwitch("buzzer",state.buzzer);
+    setSwitch("led_temp",state.led_temp);
+    setSwitch("led_gas",state.led_gas);
+
+    el("fsLastUpdate").textContent = connected
+      ? "Updated " + new Date(state.lastData).toLocaleTimeString()
+      : "No recent data";
+
+    el("fsUptime").textContent =
+      "Uptime: " + formatUptime(state.uptime_ms);
+  }
+
+  document.querySelectorAll(".fs-switch").forEach(function(button){
+    button.addEventListener("click",function(){
+      const nextState = !button.classList.contains("active");
+      const command = nextState
+        ? button.dataset.on
+        : button.dataset.off;
+
+      button.classList.toggle("active",nextState);
+
+      if(scope && typeof scope.send === "function"){
+        scope.send({
+          topic:"esp32/control",
+          payload:command
+        });
+      }else{
+        console.log("Node-RED command:",command);
+      }
+    });
+  });
+
+  if(scope && typeof scope.$watch === "function"){
+    scope.$watch("msg",function(msg){
+      if(msg) handleMessage(msg);
+    });
+  }
+
+  setInterval(render,1000);
+  render();
+})(scope);
+</script>
