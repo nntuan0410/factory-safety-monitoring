@@ -479,6 +479,11 @@
   box-shadow:0 0 10px rgba(52,211,153,.8);
 }
 
+.fs-led.danger{
+  background:var(--fs-red);
+  box-shadow:0 0 10px rgba(251,113,133,.8);
+}
+
 @keyframes fsPulse{
   0%,100%{opacity:1}
   50%{opacity:.55}
@@ -924,8 +929,12 @@
       }
     }
 
-    state.lastData = Date.now();
-    pushHistory();
+    // Ban tin retained la du lieu cu: hien thi nhung khong tinh la online.
+    if(!msg.retain){
+      state.lastData = Date.now();
+      // Chi them diem khi ban tin co so do, tranh lap diem voi status/outputs.
+      if((payload && payload.gas_adc !== undefined) || topic === "esp32/gas") pushHistory();
+    }
     render();
   }
 
@@ -1072,12 +1081,10 @@
       makePoints(history.gas,0,4095)
     );
 
-    const smokeDanger =
-      String(state.smoke).toUpperCase().includes("DETECTED") ||
-      String(state.status).toUpperCase() === "DANGER";
+    const smokeDanger = String(state.smoke).toUpperCase().includes("DETECTED");
 
     el("fsSmokeStatus").textContent =
-      smokeDanger ? "SMOKE DETECTED" : "SAFE / NORMAL";
+      !connected ? "NO DATA" : smokeDanger ? "SMOKE DETECTED" : "SAFE / NORMAL";
 
     el("fsFanStatus").textContent =
       state.fan ? "ON" : "OFF";
@@ -1085,7 +1092,8 @@
     el("fsAlarmStatus").textContent =
       (state.alert || state.buzzer) ? "ACTIVE" : "OFF";
 
-    setLed("fsSmokeLed",smokeDanger);
+    setLed("fsSmokeLed",connected);
+    el("fsSmokeLed").classList.toggle("danger",smokeDanger);
     setLed("fsFanLed",state.fan);
     setLed("fsAlarmLed",state.alert || state.buzzer);
 
@@ -1129,7 +1137,10 @@
     });
   }
 
-  setInterval(render,1000);
+  const timer = setInterval(render,1000);
+  if(scope && typeof scope.$on === "function"){
+    scope.$on("$destroy",function(){ clearInterval(timer); });
+  }
   render();
 })(scope);
 </script>

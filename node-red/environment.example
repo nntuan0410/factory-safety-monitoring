@@ -1,0 +1,4 @@
+# Chep thanh ~/.node-red/environment tren Raspberry Pi, dien gia tri that, roi khoi dong lai Node-RED.
+# KHONG dua file da dien len GitHub.
+FIREBASE_DB_URL=https://YOUR-PROJECT-default-rtdb.REGION.firebasedatabase.app
+FIREBASE_AUTH=
